@@ -12,3 +12,12 @@ Currently Working on ...
 * Updating packages to packages in LFS-8.3 (sysVinit)
 * Building i686-mlfs-linux-musl again to ensure build recipes work 
 
+Version Road Map
+<ul>
+<li>1.00: Attempted to completely cross-compile final system. Most packages will not cross-compile.</li>
+<li>1.01: Cross-compiled 90% of packages and finished final system with a chroot. Used pkg-conf instead of pkg-config. Lots of packages in BLFS fail to build in new system.</li>
+<li>2.00: First successful build. All packages were compiled for the final system under a chroot environment. Had to use a small cross-compiler toolchain (/cross-tools) to cross-compile the toolchain (/tools) to build the final system under a chroot. </li>
+<li>2.01: Added SSP and PIE as default for GCC-7.3.0</li>
+<li>_3.00: Update packages to LFS-8.3 with GCC-8.2.0_
+</ul>
+
