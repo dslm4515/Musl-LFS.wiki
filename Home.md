@@ -18,6 +18,6 @@ Version Road Map
 <li>1.01: Cross-compiled 90% of packages and finished final system with a chroot. Used pkg-conf instead of pkg-config. Lots of packages in BLFS fail to build in new system.</li>
 <li>2.00: First successful build. All packages were compiled for the final system under a chroot environment. Had to use a small cross-compiler toolchain (/cross-tools) to cross-compile the toolchain (/tools) to build the final system under a chroot. </li>
 <li>2.01: Added SSP and PIE as default for GCC-7.3.0</li>
-<li>_3.00: Update packages to LFS-8.3 with GCC-8.2.0_
+<li>3.00: Update packages to LFS-8.3 with GCC-8.2.0. Also switch from runit to s6+s6-rc
 </ul>
 
