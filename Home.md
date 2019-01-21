@@ -4,8 +4,8 @@ Project Status: _Casually_ Active
 
 Goals:
 * [ ] Properly name _all_ patches to reflect origin
-* [ ] Create a list for wget to download sources 
-* [ ] Transition from Runit to S6
+* [X] Create a list for wget to download sources 
+* [X] Transition from Runit to S6 - As of version 3.00
 * [ ] Generate HTML 'book' like LFS
 
 Currently Working on ...
