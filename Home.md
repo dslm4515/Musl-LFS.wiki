@@ -3,14 +3,14 @@ Welcome to the Musl-LFS wiki!
 Project Status: _Casually_ Active
 
 Goals:
-* [ ] Properly name _all_ patches to reflect origin
+* [X] Properly name _all_ patches to reflect origin
 * [X] Create a list for wget to download sources 
 * [X] Transition from Runit to S6 - As of version 3.00
 * [ ] Generate HTML 'book' like LFS
 
 Currently Working on ...
-* Updating packages to packages in LFS-8.3 (sysVinit)
-* Building i686-mlfs-linux-musl again to ensure build recipes work 
+* Finding what packages use utmp or utmpx
+* Testing version 7.00 on x86_64 
 
 Version Road Map
 <ul>
@@ -18,6 +18,8 @@ Version Road Map
 <li>1.01: Cross-compiled 90% of packages and finished final system with a chroot. Used pkg-conf instead of pkg-config. Lots of packages in BLFS fail to build in new system.</li>
 <li>2.00: First successful build. All packages were compiled for the final system under a chroot environment. Had to use a small cross-compiler toolchain (/cross-tools) to cross-compile the toolchain (/tools) to build the final system under a chroot. </li>
 <li>2.01: Added SSP and PIE as default for GCC-7.3.0</li>
-<li>3.00: Update packages to LFS-8.3 with GCC-8.2.0. Also switch from runit to s6+s6-rc
+<li>3.00: Update packages to LFS-8.3 with GCC-8.2.0. Also switch from runit to s6+s6-rc</li>
+<li>7.00: Binutils and GCC built once for tool chain (`/tools`) </li>
+<li>8.00: utmpx implementation
 </ul>
 
