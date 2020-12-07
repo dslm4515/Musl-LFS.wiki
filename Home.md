@@ -14,7 +14,7 @@
 * [ ] Testing version ~~7.00~~ 8.00 on x86_64 
 
 ## Navigation
-[GCC Test Results](https://github.com/dslm4515/Musl-LFS/wiki/GCC-Test-Results)
+[GCC Test Results](https://github.com/dslm4515/Musl-LFS/wiki/GCC-Test-Results-for-AMD64)
 
 
 Version Road Map
