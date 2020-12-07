@@ -6,11 +6,12 @@ Goals:
 * [X] Properly name _all_ patches to reflect origin
 * [X] Create a list for wget to download sources 
 * [X] Transition from Runit to S6 - As of version 3.00
+* [ ] Upgrade to latest s6-rc
 * [ ] Generate HTML 'book' like LFS
 
 Currently Working on ...
-* Finding what packages use utmp or utmpx
-* Testing version 7.00 on x86_64 
+* [X] Finding what packages use utmp or utmpx = shadow, procps-ng, util-linux)
+* [ ] Testing version ~~7.00~~ 8.00 on x86_64 
 
 Version Road Map
 <ul>
@@ -21,5 +22,6 @@ Version Road Map
 <li>3.00: Update packages to LFS-8.3 with GCC-8.2.0. Also switch from runit to s6+s6-rc</li>
 <li>7.00: Binutils and GCC built once for tool chain (`/tools`) </li>
 <li>8.00: utmpx implementation
+<li>9.00: Upgrade to latest s6-rc
 </ul>
 
