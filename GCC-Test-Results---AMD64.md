@@ -1,7 +1,6 @@
 # Test Results for GCC
 
-## x86_64 / AMD64
-Machine specs:
+## Machine specs:
 <ul>
 <li>CPU: AMD Athlon(tm) 7750 Dual-Core @ 2.7GHz</li>
 <li>RAM: 6 GB DDR2-800 (5.57GB usable)</li>
