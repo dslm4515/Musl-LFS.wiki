@@ -22,4 +22,5 @@ GCC configure flags:
 * `--with-mode=thumb`
 
 GCC configure reference: https://gcc.gnu.org/install/configure.html
-GCC Arch=CPU Reference" https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html
+
+GCC Architecture+CPU Reference" https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html
