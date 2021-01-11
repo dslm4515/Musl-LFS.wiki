@@ -6,12 +6,14 @@
 * [X] Properly name _all_ patches to reflect origin
 * [X] Create a list for wget to download sources 
 * [X] Transition from Runit to S6 - As of version 3.00
-* [ ] Upgrade to latest s6-rc
+* [X] Upgrade to latest s6-rc
 * [ ] Generate HTML 'book' like LFS
 
 ## Currently Working on ...
-* [X] Finding what packages use utmp or utmpx = shadow, procps-ng, util-linux)
-* [ ] Testing version ~~7.00~~ 8.00 on x86_64 
+* [X] Finding what packages use utmp or utmpx (shadow, procps-ng, util-linux)
+* [X] Tested on i686
+* [X] Tested on x86_64
+* [ ] Testing version ~~7.00~~ 8.00 on armv7l (ODROID-XU4) 
 
 ## Navigation
 [GCC Test Results](https://github.com/dslm4515/Musl-LFS/wiki/GCC-Test-Results-for-AMD64)
