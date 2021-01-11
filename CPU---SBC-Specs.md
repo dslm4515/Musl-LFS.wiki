@@ -20,3 +20,6 @@ GCC configure flags:
 * `--with-float=hard`
 * `--with-abi=aapcs-linux`
 * `--with-mode=thumb`
+
+GCC configure reference: https://gcc.gnu.org/install/configure.html
+GCC Arch=CPU Reference" https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html
