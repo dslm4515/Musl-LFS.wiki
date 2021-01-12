@@ -26,4 +26,4 @@ RAM = 2GB LPDDR3 (933MHz)
 Storage = SATA HDD over USB2
 
 * Cross Tool chain:  84m56.826s (-j8, 8 make jobs in parallel)
-* Tool chain:
+* Tool chain: 77m36.850s (-j8, 8 make jobs in parallel)
