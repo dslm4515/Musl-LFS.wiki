@@ -13,7 +13,7 @@
 * [X] Finding what packages use utmp or utmpx (shadow, procps-ng, util-linux)
 * [X] Tested on i686
 * [X] Tested on x86_64
-* [ ] Testing version ~~7.00~~ 8.00 on armv7l (ODROID-XU4) 
+* [X] Testing version ~~7.00~~ 8.00 on armv7l (ODROID-XU4) 
 
 ## Navigation
 [GCC Test Results](https://github.com/dslm4515/Musl-LFS/wiki/GCC-Test-Results-for-AMD64)
