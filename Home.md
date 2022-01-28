@@ -14,6 +14,7 @@
 * [X] Tested on i686
 * [X] Tested on x86_64
 * [X] Tested on armv7l (ODROID-XU4) 
+* [ ] Retiring my s6-boot scripts and replace it with boot-66serv
 * [ ] Testing on armv6l (Raspberry Pi Zero)
 
 ## Navigation
@@ -30,5 +31,7 @@ Version Road Map
 <li>7.00: Binutils and GCC built once for tool chain (`/tools`) </li>
 <li>8.00: utmpx implementation
 <li>9.00: Upgrade to latest s6-rc
+<li>10.00: Add zlib-ng, netbsd-curses, samurai, and NSSS alternatives/optional. Update initrd creation. Remove bin user & group. Make /bin & /sbin links to /usr/{sbin,bin} and /lib to /usr/lib
+<li>11.00: Use boot-66serv as bootscripts 
 </ul>
 
